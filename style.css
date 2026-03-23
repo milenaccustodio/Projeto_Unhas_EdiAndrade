@@ -1,0 +1,217 @@
+:root {
+    --primary-rosa: #fce4ec; /* Fundo claro */
+    --accent-rosa: #f8bbd0;  /* Detalhes */
+    --dark-rosa: #880e4f;    /* Contraste e Textos */
+    --white: #ffffff;
+    --dark: #2d2d2d;
+    --text-muted: #666;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; } /* Rolagem suave ao clicar no menu */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--dark);
+    background-color: #fff;
+}
+
+/* --- Header --- */
+header {
+    background-color: var(--white);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--dark-rosa);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover { color: var(--dark-rosa); }
+
+.btn-header {
+    background: var(--dark-rosa);
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 50px;
+}
+
+/* --- Hero --- */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.5)), 
+                url('images/unhas01.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 5%;
+}
+
+.hero-content { max-width: 800px; }
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: var(--dark-rosa);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero p { font-size: 1.2rem; margin-bottom: 2rem; color: #444; }
+
+.btn-cta {
+    text-decoration: none;
+    background: var(--dark-rosa);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(136, 14, 79, 0.3);
+}
+
+.btn-cta:hover { transform: scale(1.05); background: #ad1457; }
+
+/* --- Sobre --- */
+.about { padding: 80px 10%; background: var(--white); }
+.about-container { display: flex; align-items: center; gap: 50px; }
+.about-text { flex: 1; }
+.about-text p { margin-bottom: 15px; color: var(--text-muted); }
+.about-img { flex: 1; text-align: center; }
+.about-img img { width: 100%; max-width: 350px; border-radius: 30px; box-shadow: 20px 20px 0 var(--primary-rosa); }
+
+/* --- Serviços --- */
+.services { padding: 80px 10%; text-align: center; background-color: #fafafa; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 3rem; color: var(--dark-rosa); }
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Responsivo automático */
+    gap: 20px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s;
+    border-bottom: 4px solid var(--primary-rosa);
+}
+
+.service-card h4 { color: var(--dark-rosa); margin-bottom: 10px; }
+.service-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 15px; }
+.service-card:hover { transform: translateY(-10px); border-color: var(--dark-rosa); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+.price { font-size: 1.4rem; color: var(--dark-rosa); font-weight: 600; }
+
+/* --- Depoimentos --- */
+.testimonials { padding: 80px 10%; background: var(--primary-rosa); text-align: center; }
+.testimonial-grid { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+.testimonial-card { background: white; padding: 30px; border-radius: 15px; max-width: 400px; font-style: italic; }
+.testimonial-card span { display: block; margin-top: 15px; font-weight: bold; font-style: normal; color: var(--dark-rosa); }
+/* --- Seção de Comentários --- */
+.comment-form-container {
+    background: var(--white);
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.comment-form-container h3 {
+    color: var(--dark-rosa);
+    margin-bottom: 20px;
+}
+
+#commentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#commentForm input, #commentForm textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+#commentForm input:focus, #commentForm textarea:focus {
+    outline: none;
+    border-color: var(--dark-rosa);
+}
+
+.comment-footer {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.comment-footer strong { color: var(--dark-rosa); }
+.comment-footer span { color: #999; }
+
+/* --- Galeria --- */
+.gallery { padding: 80px 5%; background-color: var(--white); text-align: center; }
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+.gallery-grid img { width: 100%; height: 300px; object-fit: cover; border-radius: 10px; transition: 0.3s; }
+.gallery-grid img:hover { filter: brightness(0.8); }
+
+/* --- Footer --- */
+footer { padding: 60px 20px; text-align: center; background: var(--dark); color: #ccc; }
+
+/* --- Botões Sociais --- */
+.whatsapp-float, .instagram-float {
+    position: fixed;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp-float { bottom: 30px; background-color: #25d366; color: white; }
+.instagram-float { bottom: 105px; background: linear-gradient(45deg, #f09433, #bc1888); color: white; }
+.whatsapp-icon, .instagram-icon { width: 30px; fill: white; }
+.whatsapp-float:hover, .instagram-float:hover { transform: scale(1.1); }
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .about-container { flex-direction: column; text-align: center; }
+    header { padding: 15px; }
+    nav { display: none; } /* Esconde menu no mobile para focar no botão fixo */
+    .whatsapp-float, .instagram-float { width: 50px; height: 50px; right: 20px; }
+    .instagram-float { bottom: 85px; }
+}
